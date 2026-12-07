@@ -5,6 +5,9 @@ Never implicitly merge or rebase work. The owner authorized the audited public
 release; keep raw caches, private backups and original sensitive history private.
 See `docs/RELEASE-AUDIT.md` for the publication cleanup and retained provenance.
 
+For historical verifiers and queue audits, use the full tagged checkout described
+in results/README.md. The compact main tree contains selected evidence only.
+
 Retain research evidence; raw downloads belong in ignored `data/`, with URLs and
 SHA-256 hashes in committed run manifests. Never execute downloaded shell scripts.
 Do not describe a periodogram peak as a planet discovery. Catalog non-matches are

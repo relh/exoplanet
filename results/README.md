@@ -14,6 +14,16 @@ This directory preserves individual experiments, including plans, measurements, 
 
 The [earlier vetting plan](remaining-vetting-audit-20261012/ASSESSMENT.md) records the rationale for the final tests; its pending-work statements are historical. Consult the current evidence index for their outcomes.
 
+## Full evidence checkout
+
+The default checkout includes the indexed assessments, manuscript and dashboard inputs, and the December DDT remeasurement. For the complete historical directory layout, clone the archived snapshot into a separate folder:
+
+```sh
+git clone --depth 1 --branch evidence-2026-12-07 https://github.com/relh/exoplanet.git exoplanet-evidence
+```
+
+The annotated tag resolves to commit `81d8fac4f6c1d147bf25bdef9294ff3f0849a7d2`. Use that directory for historical verifiers that enumerate earlier runs or depend on their relative paths. A full-history clone can also open the snapshot with `git worktree add --detach ../exoplanet-evidence evidence-2026-12-07`. Local raw observation caches have separate retrieval and access requirements.
+
 ## Reading a run
 
 Start with its `ASSESSMENT.md`, then inspect the plan, measurements and provenance it references. A `verification.json` describes checks within a stated scope; it does not prove astrophysical validity. Some runs use different filenames, documented in their reports.

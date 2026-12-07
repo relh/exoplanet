@@ -62,6 +62,8 @@ The planned searches are complete. Further archival checks and observing plans h
 
 ## Explore the results or run the code
 
+For a compact first checkout, run `git clone --depth 1 --single-branch https://github.com/relh/exoplanet.git`. The [DDT proposal and primer](docs/ddt-20261207/) are on `main`. The [full evidence snapshot](https://github.com/relh/exoplanet/tree/evidence-2026-12-07/results) preserves the original per-target outputs, run manifests and source snapshots. See the [results guide](results/README.md#full-evidence-checkout) to reproduce a historical analysis.
+
 Start with the [local evidence explorer](dashboard/README.md) for interactive light curves and comparisons. Each saved experiment links its assessment to measurements, data sources and verification. The [results guide](results/README.md) explains the layout.
 
 To install the search tools, use Python 3.12 and `uv`:
