@@ -1,0 +1,43 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=.72in,top=.58in,bottom=.65in]{geometry}
+\usepackage{graphicx,xcolor,hyperref}
+\definecolor{ink}{HTML}{17566A}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Short-cadence follow-up of two TESS transit-like signals},pdfauthor={Richard Higgins}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}
+\newcommand{\head}[1]{\par\smallskip{\large\sffamily\bfseries\color{ink}#1}\par}
+\newcommand{\captext}[2]{{\small\textbf{Figure #1.} #2\par}}
+\begin{document}
+{\sffamily TESS DIRECTOR'S DISCRETIONARY TIME\hfill Revised 7 December 2026}\par
+{\LARGE\bfseries Short-cadence follow-up of two TESS transit-like signals}\par
+Richard Higgins $\cdot$ Independent researcher $\cdot$ richard@relh.net
+\head{Observing request}
+I request one two-minute target stamp for \textbf{TIC 80387959} in Sector 113 (17 January--13 February 2027). Please use Sector 114 only as a suitable fallback and exclude any sector already covered at two-minute cadence by DDT104 or another program. Sector 111 already has an allocation. DDT104 lists a candidate at this TIC without giving its period. The evidence became available after the Cycle 9 GI deadline, and the next GI cycle cannot cover these windows.
+\head{TIC 80387959\quad Priority 1.0\quad $T=10.52$}
+A box least squares search [1] identified a recurring dip in TESS-SPOC photometry [2]. I used Sectors 10, 36, 37 and 63 to fix the period (4.192168718 d), reference midpoint (1575.375831 BTJD) and duration (2.226 h) before opening either later QLP sector [3]. BTJD denotes $\mathrm{BJD}_{\mathrm{TDB}}-2457000$. I measured the inverse-variance-weighted flux difference inside and outside the predicted dip, without adjusting its phase in either sector.
+\par\centerline{\includegraphics[width=.88\linewidth]{frozen-folds.pdf}}
+\captext{1}{QLP flux folded on the original prediction. Points are 30-minute display averages. Shading marks the fixed duration. The measured depths were $621\pm98$ ppm (S90) and $651\pm114$ ppm (S100). Predicted timing spreads of 0.02477 and 0.02679 d both met the preselected half-duration limit of 0.04637 d. Errors are conditional on the reduction and fit.}
+\par\centerline{\includegraphics[width=.82\linewidth]{sector-depths.pdf}}
+\captext{2}{Retrospective fits to the four training sectors and two later sectors, using exposure-integrated boxes and a separate local slope and intercept per event. Circles show TESS-SPOC, squares QLP. All single-event omissions retained positive depth. Odd/even depths and secondary tests at half phase showed no consistent anomaly. A time-averaging check [4] widened the S100 uncertainty from 99 to 133 ppm at a depth of 582 ppm.}
+\head{Sector 111 quick-look images}
+My preliminary aperture photometry of TICA full-frame images [5] gives $850\pm200$ ppm on 27 November and $540\pm210$ ppm on 1 December (UTC) in the smaller aperture. Each predicted window contains 40 exposures with baseline on both sides. Both dips persist in the larger aperture, which uses the same images. The combined result falls below my preset $5\sigma$ threshold. This release ends on 3 December, before the 5 December window. The two-minute check is pending.
+\newpage
+{\sffamily TESS DIRECTOR'S DISCRETIONARY TIME\hfill Richard Higgins}\par
+\head{What one additional sector would measure}
+The tess-point model places TIC 80387959 on camera 3, CCD 2 in Sector 113 and nearer the detector edge on camera 2, CCD 4 in Sector 114 [6]. Sector 113 spans about six predicted events before gaps. Two-minute cadence gives about 67 samples per full event and matches the Sector 111 stamp. I would measure depth at the fixed ephemeris, record coverage on both sides of each event, and repeat the extraction with different apertures to check whether the dip depends on which pixels are included. A well-covered sector with sufficient precision to recover a 600 ppm dip could test recurrence even if the fitted depth is near zero.
+
+TIC 80387965 lies about 14 arcsec from the target. TESS blends the pair. Depth changes with aperture or detector placement could flag contamination, but identifying the dimming star requires resolved photometry. A blended stellar eclipse remains viable.
+\head{TIC 402358350\quad Priority 0.8\quad $T=9.43$}
+The ephemeris fixed from Sectors 40, 41 and 54 before inspecting Sector 81 was $P=11.769544332$ d, $t_0=2392.992869$ BTJD, with duration $D=3.456$ h. Two Sector 81 events gave $635\pm72$ ppm at that prediction. The propagated timing spread was 0.09142 d (2.19 h), exceeding the preselected 0.072 d (1.73 h) limit. Another well-sampled epoch could refine the timing for resolved follow-up.
+\par\centerline{\includegraphics[width=.91\linewidth]{../../paper/figures/402-events.png}}
+\captext{3}{All eight usable events. Time is relative to the predicted midpoint in units of $D$. Orange and blue show simple aperture flux (SAP) and pipeline-corrected flux (PDCSAP) from the same exposures. The illustrated linear baselines use points between one and three durations on either side. A ninth predicted event fell in a Sector 40 gap.}
+I varied polynomial degree (constant, linear, quadratic) and baseline extent ($3D$, $5D$) in both flux products, masking the central $\pm D$ when fitting the baseline. All eight events had positive depths under all 12 choices. The combined depth ranged from 590 to 659 ppm. One matched off-event SAP window was deeper than its event for five of six baselines. The host remains uncertain. \textbf{No current sector is requested.} My pointing check found no active-pixel placement in the remaining published pointings through Sector 134. I would welcome guidance on a feasible later pointing.
+\head{References and analysis records}
+{\small
+[1] \href{https://doi.org/10.1051/0004-6361:20020802}{Kov\'acs, Zucker \& Mazeh (2002), A\&A 391, 369} (box least squares).
+[2] \href{https://archive.stsci.edu/hlsp/tess-spoc}{Caldwell et al. (2020), TESS-SPOC}.
+[3] \href{https://archive.stsci.edu/hlsp/qlp}{Huang et al. (2020), QLP and subsequent release notes}.
+[4] \href{https://doi.org/10.1111/j.1365-2966.2006.11012.x}{Pont, Zucker \& Queloz (2006), MNRAS 373, 231} (correlated noise).
+[5] \href{https://archive.stsci.edu/hlsp/tica}{MAST, TICA Sector 111, orbit 1a}.
+[6] \href{https://github.com/tessgi/tess-point}{tess-point}, \href{https://tess.mit.edu/observations/sector-113/}{Sector 113 pointing} and \href{https://tess.mit.edu/science/ddt/}{DDT104 listing}.
+\href{https://github.com/relh/exoplanet/blob/a89b5885d35565e7a818444ee567b416d9dc5dda/paper/candidates.pdf}{Higgins, public analysis with event measurements, controls and source tests}.}
+\end{document}
