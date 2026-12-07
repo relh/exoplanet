@@ -4,6 +4,8 @@
 
 Use [README.md](README.md) for the shortlist, [CHECKED-RESULTS.md](CHECKED-RESULTS.md) for evidence, and [CODE-ORGANIZATION.md](CODE-ORGANIZATION.md) for implementation and data-access rules. Historical reports can contain superseded next steps.
 
+The [7 December DDT audit](results/ddt-recheck-20261207/ASSESSMENT.md) remeasured the two priority signals. Sector 111 orbit 1a quick-look images at the November 27 and December 1 epochs are now inspected. The two-minute data for those dates share an observing epoch with the quick-look images. Preserve these access boundaries when planning the two-minute check.
+
 ## Active goal — decisive evidence for the two priority signals
 
 Requested on 13 October 2026: determine whether the investigated dips around TIC 80387959 and TIC 402358350 have a planetary origin, prioritizing TIC 80387959.

@@ -1,0 +1,67 @@
+\documentclass[12pt,letterpaper]{article}
+\usepackage[margin=.85in]{geometry}
+\usepackage{graphicx,amsmath,xcolor,hyperref}
+\definecolor{sea}{HTML}{165A68}
+\hypersetup{colorlinks=true,urlcolor=sea,pdftitle={Reading the TESS light curves},pdfauthor={DDT evidence review}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}
+\newcommand{\titleline}[2]{{\small\sffamily TESS PHOTOMETRY\hfill #1 / 4}\par{\LARGE\bfseries #2}\par}
+\newcommand{\topic}[1]{\par{\large\bfseries\color{sea}#1}\par}
+\begin{document}
+\titleline{1}{From an image to a dip}
+Imagine summing the light in a small patch of a TESS image around a star. Take another image a few minutes later and repeat. Each sum is one brightness measurement. A plot of those sums against time is a \textbf{light curve}. The patch is the \textbf{aperture}. Each camera observes a region during a \textbf{sector}, usually about a month.
+\topic{How small is 600 parts per million?}
+Suppose the aperture usually collects 1,000,000 units of light after subtracting the sky background. During an event it averages 999,400. The missing fraction is
+\[
+  \frac{1{,}000{,}000 - 999{,}400}{1{,}000{,}000}=0.000600=0.060\%=600\ \mathrm{ppm}.
+\]
+This is an illustration. The actual analysis estimates the ordinary brightness, or \textbf{baseline}, using exposures around each event. Measurements on both sides help distinguish a short dip from a gradual drift.
+\topic{Read this real light curve}
+\includegraphics[width=\linewidth]{frozen-folds.pdf}
+
+These are two different visits to the field around TIC 80387959. Zero hours is the midpoint predicted from earlier data. The shaded band is the predicted event duration. Each dot averages measurements in a half-hour bin for display. Relative flux can fall below zero because we subtracted the reference brightness. A downward excursion corresponds to a positive measured depth.
+\topic{What could make that shape?}
+A planet crossing a star can block some light. Two stars eclipsing each other can do the same, even when their light enters the aperture from a nearby position. Spacecraft pointing and background changes can also alter the measured flux. The following checks ask which explanations survive.
+\newpage
+\titleline{2}{How a pattern becomes a prediction}
+\topic{First find a repeating interval}
+Box least squares (BLS) tries a series of periods, midpoints and durations. At each trial it asks how much better a short dim state plus an ordinary state describes the light curve than constant brightness. Searching many possibilities gives random fluctuations many chances to line up. A high peak earns a closer look.
+
+How often could our search miss something real? We also ran it on five preselected known planets. Four had a period among the top three peaks within 1\% of the catalog value. Only two passed every screening cut. This small control set shows how a real signal can miss a cutoff. It gives no measurement of the Science Office pipelines' performance.
+
+\textbf{Folding} lines up measurements taken the same number of hours from each predicted midpoint. A recurring shallow dip becomes easier to see. The fold can hide one bad event, so we also inspect individual visits and repeat the fit after omitting each event in turn.
+\topic{Then fix the clock before looking}
+A clock, or \textbf{ephemeris}, has a reference midpoint $t_0$ and period $P$. The midpoint $n$ cycles later is $t_0+nP$. BTJD is the time in days after subtracting 2,457,000 from the barycentric Julian date on the TDB time scale. The barycentric correction accounts for differences in light travel time as the observer moves.
+
+For TIC 80387959, four earlier sectors fixed $P=4.192168718$ days and a duration of 2.226 hours. Without moving the predicted window, the later sectors gave depths of $621\pm98$ and $651\pm114$ ppm. Different allowed versions of the earlier clock spread their predicted midpoints by about 36 and 39 minutes respectively. Both were within the preselected half-duration limit of about 67 minutes. A new reduction of those same exposures can test the measurement method. A new sector can test the clock on different photons.
+
+An earlier version of this clock predicted Sector 63 less precisely than required. Sector 63 then helped train the revised clock. That history is why we count Sectors 90 and 100 as the later prediction tests and describe the six-sector plot as a retrospective check.
+\topic{Why the second target gets a different verdict}
+For TIC 402358350 the adopted period was 11.769544332 days. Sector 81 showed $635\pm72$ ppm at that clock. The timing spread, however, reached 2.19 hours, exceeding the 1.73-hour limit set before inspecting that sector. These are two separate questions: how much flux fell inside the chosen window, and how precisely earlier data could predict the window. A narrow ground observation might miss the event even if the proposed clock is close.
+\newpage
+\titleline{3}{Could the processing create the dip?}
+\topic{Change how the baseline is measured}
+For TIC 402358350 the check used flat, sloping and curved baselines, each over a shorter and a longer interval. The central region was protected so the baseline fit would not absorb the dip. We applied those six choices to two reductions: simple aperture flux (SAP) and pipeline-corrected flux (PDCSAP). Eight events qualified; a ninth predicted event fell in a data gap. Across the 12 combinations, the \emph{combined} depths ranged from 590 to 659 ppm. Every usable individual event had a positive depth; individual depths can lie outside that combined range.
+\centerline{\includegraphics[width=.9\linewidth]{../../paper/figures/402-events.png}}
+Read each panel as a separate visit. Gray marks the predicted window. Orange and blue use the same exposures, so agreement checks sensitivity to processing. A data gap supplies no measurement.
+\topic{Try to break the interpretation}
+\textbf{Omission and controls.} Does the result survive dropping the strongest event? Can an ordinary off-event interval look just as deep? For TIC 402358350, one matched SAP comparison window was deeper than its event under five of the six baseline choices. That weakens a claim based solely on the depth.
+
+\textbf{Injections and noise.} Adding a dip of known size tests how much a method would recover under the conditions tested. Time-averaging checks whether neighboring exposures wander together. In the six-sector local fits for TIC 80387959, the Sector 100 result was $582\pm99$ ppm; allowing for measured correlations widened that error to 133 ppm. A depth divided by its error measures precision under the chosen model. Turning it into a false-alarm probability would require calibrating the entire search and its noise.
+\newpage
+\titleline{4}{Which star dimmed? What would another sector buy?}
+\topic{Two stars can share one measurement}
+TIC 80387965 is about 14 arcseconds from TIC 80387959. Their light overlaps in TESS images. For example, if a neighboring star supplies 5\% of all aperture light and loses 1.2\% of its own light in an eclipse, the total falls by $0.05\times0.012=600$ ppm. Those illustrative percentages show why the measured depth alone cannot identify the star.
+
+Comparing in-event and out-of-event images can locate the missing light. Changing the aperture can reveal whether the depth depends on which pixels are included. The historical pointing-correction test passed only 3 of 4 controls, and the aperture-contrast test passed 5 of 8. Those methods did not qualify for assigning these signals to a host. Resolved images during an event could measure each star separately.
+
+Alternating deep and shallow events can expose an eclipsing binary folded at half its true period. An additional dip halfway between primary events can also flag a binary. TIC 80387959 showed neither pattern consistently. Dilution can hide either signature, and an eccentric binary can eclipse away from half phase. The statistical model compared planet and stellar-eclipse scenarios. It can assign weight to a planet even when fed a flat light curve, because its scenario list omits an instrumental or no-signal explanation. A high model weight alone cannot give the chance that this signal is a planet.
+\topic{Read the Sector 111 check in one sentence}
+Using a fixed $3\times3$-pixel aperture in the first quick-look images, the two predicted windows give $933\pm223$ and $501\pm246$ ppm. Combined, that is $738\pm165$ ppm, or $4.47\sigma$, below the preselected $5\sigma$ threshold. The larger aperture also gives positive depths, with lower precision. Both apertures include light from the same pair. These full-frame images and a two-minute stamp covering the same dates would share the underlying observing epoch.
+
+\topic{What to say to the review team}
+\textbf{TIC 80387959:} Earlier observations predict dips that recur. A separate two-minute sector could test the prediction at a different detector placement and the depth across aperture choices. Two-minute sampling gives about 67 measurements across a complete 2.226-hour event, before gaps and quality cuts.
+
+\textbf{TIC 402358350:} The dimming survives multiple baseline choices, but the clock needs improvement and the host remains uncertain. A feasible later pointing would help schedule observations with enough timing coverage. Neither signal has been established as a planet.
+
+{\small Read further: \href{https://doi.org/10.1051/0004-6361:20020802}{Kov\'acs et al., BLS}; \href{https://doi.org/10.1111/j.1365-2966.2006.11012.x}{Pont et al., correlated noise}; \href{https://tess.mit.edu/followup/}{TESS Follow-up Observing Program}; \href{https://archive.stsci.edu/hlsp/tica}{MAST quick-look images}.}
+\end{document}

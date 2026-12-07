@@ -12,14 +12,14 @@ The table lists the six remaining leads, ordered by follow-up priority. TIC numb
 
 | Star | Repeat interval | Evidence so far | Main unanswered question |
 |---|---:|---|---|
-| **TIC 80387959** | 4.19217 days | Dips return at predicted times in two later datasets and remain visible across six datasets. | Which star is dimming, and why does the measured depth change? |
-| **TIC 402358350** | About 11.76954 days | Eight dips remain visible across twelve ways of estimating the surrounding brightness. | Which star is dimming, and can we predict future events accurately enough? |
+| **TIC 80387959** | 4.19217 days | Dips return at predicted times in two later datasets and remain visible across six historical sectors. A [Sector 111 quick-look remeasurement](results/ddt-recheck-20261207/tica/ASSESSMENT.md) gives 738 ± 165 ppm across two predicted windows, below the preset 5σ threshold. | Which star is dimming, and why does the measured depth change? |
+| **TIC 402358350** | About 11.76954 days | [Eight usable dips reproduce across twelve baseline and flux-product choices](results/ddt-recheck-20261207/secondary/ASSESSMENT.md). The Sector 81 timing spread exceeds its preset limit. | Which star is dimming, and can we predict future events accurately enough? |
 | **TIC 241928959** | About 3.533 days | [Five dips remain when any one event is left out](results/event-baseline-six-20261012/ASSESSMENT.md). | Is this a planet, a stellar companion or a blend? A separate observing epoch is still missing. |
 | **TIC 469309982** | About 2.8905 days | [Some tests retain the pattern, but later observations give weak or mixed results](results/reliability-469309982-20261012/ASSESSMENT.md). | Is the pattern repeatable, and which star produces it? |
 | **TIC 96166003** | About 0.955 days | [A dip appears in one later dataset, but depends on the timing model](results/new-epochs-469309982-96166003-20261012/ASSESSMENT.md). | Does the signal repeat reliably, or come from a neighboring star? |
 | **TIC 5546257** | 1.76729 days | [Dimming in a nearby eclipsing star strengthens the case for contamination](results/extension-402358350-5546257-20261012/ASSESSMENT.md). | Can that neighbor fully explain the selected pattern and its apparent period? |
 
-These are our research assessments, not official catalog classifications. We have not established that any signal is a new discovery. The [evidence index](CHECKED-RESULTS.md) records the full investigation, including leads we rejected and checks that failed. Results were last reviewed on **13 October 2026**.
+These are our research assessments, not official catalog classifications. We have not established that any signal is a new discovery. The [evidence index](CHECKED-RESULTS.md) records the full investigation, including leads we rejected and checks that failed. The six-target index dates to 13 October 2026. The [7 December DDT audit](results/ddt-recheck-20261207/ASSESSMENT.md) rechecks the two priority targets. A [four-page illustrated primer](docs/ddt-20261207/reading-the-light-curves.pdf) explains the measurements and their limits.
 
 ## Evidence for the strongest leads
 
