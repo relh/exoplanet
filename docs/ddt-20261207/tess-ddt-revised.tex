@@ -4,7 +4,7 @@
 \definecolor{ink}{HTML}{174E61}
 \hypersetup{colorlinks=true,urlcolor=ink,pdftitle={Two-minute observations of TIC 80387959 in Sector 113},pdfauthor={Richard Higgins}}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
+\setlength{\parskip}{4pt}
 \newcommand{\heading}[1]{\par\smallskip{\large\bfseries #1}\par}
 \newcommand{\captiontext}[2]{{\small\textbf{Figure #1.} #2\par}}
 \begin{document}
@@ -15,27 +15,27 @@ Richard Higgins \quad Independent researcher \quad \href{mailto:richard@relh.net
 \heading{1\quad DDT justification}
 I request \textbf{one two-minute target stamp for TIC 80387959} in Sector 113 (17 January--13 February 2027) to test whether a 4.19-day dimming signal recurs at its predicted times on a different detector from Sector 111. Sector 114 is a fallback if Sector 113 is unavailable and the edge placement is suitable. If DDT104 or another program already provides the requested coverage, those data suffice. DDT104 lists a candidate at this TIC without a period in the public summary [1]. Sector 111 already has a two-minute allocation.
 
-The evidence supporting this request was assembled in October 2026, after the Cycle 9 Guest Investigator deadline. Both observing windows fall in Cycle 9 and precede the start of Cycle 10 [2]. TIC 402358350, the second entry in the ranked list, is included for future pointing guidance only.
+The evidence supporting this request was assembled in October 2026, after the Cycle 9 Guest Investigator deadline. Both observing windows fall in Cycle 9 and precede the start of Cycle 10 [2]. TIC 402358350 (priority 0.8) is included below for future pointing guidance only; no current sector is requested for it.
 
 \heading{2\quad Scientific justification}
-A box least squares search [3] identified a periodic dip in TESS-SPOC photometry [4] of TIC 80387959 ($T=10.52$, priority 1.0). From Sectors 10, 36, 37 and 63 I fixed the period at 4.192168718 d, the reference midpoint at 1575.375831 BTJD and the duration at 2.226 h. I then measured the inverse-variance-weighted difference between in-event and nearby out-of-event flux in two later QLP sectors [5], keeping the predicted times fixed. Times throughout are $\mathrm{BJD}_{\mathrm{TDB}}-2457000$.
+TIC 80387959 ($T=10.52$, priority 1.0) is a bright dwarf star ($T_{\mathrm{eff}}\approx5220$ K, $R_\star\approx0.80\,R_\odot$, $d\approx116$ pc); if on-target and undiluted, a $\sim$600 ppm dip corresponds to a $\sim$2.1\,$R_\oplus$ companion accessible to ground-based follow-up. A box least squares search [3] identified a periodic dip in TESS-SPOC photometry [4]. From Sectors 10, 36, 37 and 63 I fixed the nominal ephemeris ($P=4.1921687$ d, $t_0=1575.375831$ BTJD, duration $2.226$ h) and measured the inverse-variance-weighted difference between in-event and nearby out-of-event flux in two later QLP sectors [5] without adjusting the phase. Times throughout are $\mathrm{BJD}_{\mathrm{TDB}}-2457000$.
 
-\centerline{\includegraphics[width=\linewidth]{frozen-folds.pdf}}
+\centerline{\includegraphics[width=.86\linewidth]{frozen-folds.pdf}}
 \captiontext{1}{TIC 80387959 at the prediction made before either QLP sector was inspected. Points are 30-minute display averages. Shading marks the predicted event. Depths are $621\pm98$ ppm (Sector 90) and $651\pm114$ ppm (Sector 100). The propagated timing spreads, 36 and 39 minutes, both met the preselected 67-minute limit.}
 
 Local fits with a separate baseline for each event recovered positive depths in all six sectors and after each single-event omission. The odd and even depths showed no consistent difference. In Sector 100 the local fit gave $582\pm133$ ppm after allowing for correlated noise by time averaging [6]. TIC 80387965 lies $13.76''$ away. A roughly 1.4--1.7\% eclipse on that neighbor could account for the aperture signal at equal aperture throughput for the two stars. Identifying the host requires resolved photometry.
 
-\textbf{Sector 111.} The first Sector 111 TICA full-frame images [7] cover predicted events on 27 November and 1 December. With a fixed $3\times3$-pixel aperture and a local linear baseline, I measured $933\pm223$ and $501\pm246$ ppm. Each window has 40 exposures inside the event and 80 on each baseline side. The combined depth, $738\pm165$ ppm ($4.47\sigma$), falls below my preset $5\sigma$ threshold. A $5\times5$ aperture gives $617\pm206$ ppm from the same images. The Sector 111 two-minute analysis is pending.
+\textbf{Sector 111.} The first Sector 111 TICA full-frame images [7] cover predicted events on 27 November and 1 December (40 in-event exposures and 80 on each baseline side per event). With a fixed $3\times3$-pixel aperture and local linear baseline, I measured $933\pm223$ and $501\pm246$ ppm, combining to $738\pm165$ ppm ($4.47\sigma$, below my preset $5\sigma$ threshold). A $5\times5$ aperture gives $617\pm206$ ppm from the same images. The Sector 111 two-minute analysis is pending.
 
 \newpage
 \heading{3\quad Target justification and feasibility}
-Sector 113 contains six predicted midpoints before gaps. The tess-point model [8] places the target on camera 3, CCD 2, about 354 pixels from the nearest edge. Sector 114 places it on camera 2, CCD 4, about 45 pixels from an edge. Two-minute stamps give about 67 samples per full event and match the sampling of the allocated Sector 111 stamp. I can therefore compare event profiles and vary the extraction aperture in both sectors at the same cadence. Both listed targets are fainter than $T=7$. For a 600 ppm signal, a combined depth uncertainty of 120 ppm would give $5\sigma$. The QLP uncertainties in Figure 1 reached this scale. The Sector 111 quick-look measurement illustrates the risk of relying on only two events.
+Sector 113 contains six predicted midpoints before gaps. The tess-point model [8] places the target on camera 3, CCD 2, about 354 pixels from the nearest edge. Sector 114 places it on camera 2, CCD 4, about 45 pixels from an edge. Two-minute stamps provide about 67 samples per full event (versus $\sim$40 in 200 s FFIs), improving ingress/egress sampling across the 2.23 h duration, and yield uniform SPOC two-minute products (PDCSAP, target pixel files and centroid diagnostics) directly comparable to the allocated Sector 111 stamp rather than mixing two-minute SPOC and FFI reductions. Both targets are fainter than $T=7$, so two-minute rather than 20-second cadence is appropriate. For a 600 ppm signal, a combined depth uncertainty of 120 ppm would give $5\sigma$; the QLP uncertainties in Figure 1 reached this scale, whereas the two-event Sector 111 quick-look measurement illustrates the risk of relying on fewer transits.
 
 I will fit a common depth at the fixed times, record coverage and depth for each event, and repeat the extraction with different apertures. A consistent depth on both detectors would support choosing this field for resolved follow-up. A well-covered result near zero with sufficient precision to exclude 600 ppm would challenge recurrence at that depth. Gaps or larger errors would leave the test inconclusive.
 
-\textbf{TIC 402358350 ($T=9.43$, priority 0.8).} The ephemeris from Sectors 40, 41 and 54 gives $P=11.769544332$ d, $t_0=2392.992869$ BTJD and duration $D=3.456$ h. Sector 81 gave $635\pm72$ ppm at that prediction, but the timing spread of 2.19 h exceeded the 1.73 h limit. A later sector could refine the clock for resolved observations. My pointing check found no active-pixel placement in the remaining published pointings through Sector 134. I would welcome guidance on a feasible later pointing.
+\textbf{TIC 402358350 ($T=9.43$, priority 0.8).} The nominal ephemeris from Sectors 40, 41 and 54 gives $P=11.769544$ d, $t_0=2392.992869$ BTJD and duration $D=3.456$ h. Sector 81 gave $635\pm72$ ppm at that prediction, but the timing spread of 2.19 h exceeded the 1.73 h limit. A later sector could refine the clock for resolved observations. My pointing check found no active-pixel placement in the remaining published pointings through Sector 134. I would welcome guidance on a feasible later pointing.
 
-\centerline{\includegraphics[width=.91\linewidth]{../../paper/figures/402-events.png}}
+\centerline{\includegraphics[width=.84\linewidth]{../../paper/figures/402-events.png}}
 \captiontext{2}{Eight usable events for TIC 402358350. Orange is aperture flux (SAP), blue is corrected flux (PDCSAP) from the same exposures. The example uses a linear baseline. Across constant, linear and quadratic baselines fitted over $1$--$3D$ or $1$--$5D$ on either side, combined depths span 590--659 ppm. One off-event SAP window was deeper than its event under five of six baselines.}
 
 \heading{4\quad References}
