@@ -1,9 +1,10 @@
 \documentclass[11pt,letterpaper]{article}
 \usepackage[margin=1in]{geometry}
-\usepackage{graphicx}
-\usepackage[hidelinks]{hyperref}
+\usepackage{graphicx,xcolor}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{174E61}
 \newcommand{\sciencetitle}{The 4.19-day transit-like signal in the TIC 80387959 field}
-\hypersetup{pdftitle={The 4.19-day transit-like signal in the TIC 80387959 field},pdfauthor={Richard Higgins}}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={The 4.19-day transit-like signal in the TIC 80387959 field},pdfauthor={Richard Higgins}}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{3pt}
 \newcommand{\heading}[1]{\par\addvspace{5pt}{\large\bfseries #1\par}\nobreak}
@@ -11,21 +12,21 @@
 \begin{document}
 {\Large\bfseries \sciencetitle\par}
 {\small Richard Higgins, independent researcher \enspace(\href{mailto:richard@relh.net}{richard@relh.net})\hfill TESS Cycle 9 DDT \enspace$\cdot$\enspace 7 December 2026\par}
-\smallskip\hrule
+\smallskip\hrule\smallskip
 
 Two TESS sectors show a dip of about 600~ppm at times predicted by the 4.19-day ephemeris. Recurrence at a comparable depth on a different detector would strengthen the case for resolved photometry to identify which star dims.
 
 \heading{DDT justification}
-I request two-minute photometry of TIC 80387959 in Sector 113 (17 January--13 February 2027), with Sector 114 as a fallback if the placement is suitable and Sector 113 is unavailable. Both windows fall between the Cycle 9 Guest Investigator deadline and the start of Cycle 10 [2]. Sector 111 already has a two-minute allocation. DDT104 lists a candidate in this field without specifying its period [1]. Coverage of the requested sector by DDT104 or another program would suffice.
+I request two-minute photometry of TIC 80387959 in Sector 113 (17 January--13 February 2027), with Sector 114 as a fallback if the placement is suitable and Sector 113 is unavailable. The supporting evidence was assembled in October 2026, after the Cycle 9 Guest Investigator deadline, and both windows precede Cycle 10 [1]. Sector 111 already has a two-minute allocation. DDT104 lists a candidate in this field without specifying its period [2]. Coverage of the requested sector by DDT104 or another program would suffice.
 
 \heading{Scientific justification}
-TIC 80387959 ($T=10.52$, priority 1.0) is a dwarf with $T_{\rm eff}\approx5220$~K, $R_\star\approx0.80\,R_\odot$ and $d\approx116$~pc. If the dip is an undiluted transit of this star, a depth of 600~ppm implies a companion radius of about $2.1\,R_\oplus$. A box least squares search [3] identified the signal in TESS-SPOC photometry [4]. Sectors 10, 36, 37 and 63 fixed the ephemeris ($P=4.1921687$~d, $t_0=1575.375831$~BTJD, duration 2.226~h). In two later QLP sectors [5], I measured the inverse-variance-weighted difference between in-event and nearby out-of-event flux at the predicted phase (Figure~1). BTJD denotes $\mathrm{BJD}_{\mathrm{TDB}}-2457000$.
+TIC 80387959 ($T=10.52$, priority 1.0) is a dwarf with $T_{\mathrm{eff}}\approx5220$~K, $R_\star\approx0.80\,R_\odot$ and $d\approx116$~pc. If the dip is an undiluted transit of this star, a depth of 600~ppm implies a companion radius of about $2.1\,R_\oplus$. A box least squares search [3] identified the signal in TESS-SPOC photometry [4]. Sectors 10, 36, 37 and 63 fixed the ephemeris ($P=4.1921687$~d, $t_0=1575.375831$~BTJD, duration 2.226~h). In two later QLP sectors [5], I measured the inverse-variance-weighted difference between in-event and nearby out-of-event flux at the predicted phase (Figure~1). BTJD denotes $\mathrm{BJD}_{\mathrm{TDB}}-2457000$.
 
 \centerline{\includegraphics[width=.92\linewidth]{frozen-folds.pdf}}
 \captiontext{1}{Predicted events in Sectors 90 and 100. Points are 30-minute averages of the folded flux. Shading marks the predicted window. Depths are $621\pm98$ and $651\pm114$~ppm, respectively. The propagated timing spreads (36 and 39 min) are within the preselected 67-min limit.}
 
 \centerline{\includegraphics[width=.90\linewidth]{sector-depths.pdf}}
-\captiontext{2}{Retrospective depth estimates for TIC 80387959 with a local baseline for each event. Bars show conditional fit uncertainties. Sectors 90 and 100 reuse the exposures in Figure~1. In Sector 100, accounting for time-correlated noise increases the uncertainty from 99 to 133~ppm [6].}
+\captiontext{2}{Retrospective depth estimates for TIC 80387959 with a local baseline for each event; circles show TESS-SPOC and squares show QLP. Bars show conditional fit uncertainties. Sectors 90 and 100 reuse the exposures in Figure~1. In Sector 100, accounting for time-correlated noise increases the uncertainty from 99 to 133~ppm [6].}
 
 The depth is positive in all six sectors and remains positive when any one event is omitted. The earlier sectors show deeper dips (Figure~2). Odd and even events show no consistent depth difference. TIC 80387965 lies $13.76''$ away. A 1.4--1.7\% eclipse on this neighbor could produce the observed dip if the aperture admits equal fractions of each star's flux. Resolved photometry is needed to identify which star dims.
 
@@ -33,7 +34,7 @@ The depth is positive in all six sectors and remains positive when any one event
 \heading{Target justification and feasibility}
 \textbf{Existing Sector 111 coverage.} The first TICA full-frame images [7] cover the 27 November and 1 December events, with 40 exposures in each predicted window and 80 on either side. A $3\times3$-pixel aperture and local linear baseline give depths of $933\pm223$ and $501\pm246$~ppm. The combined depth is $738\pm165$~ppm ($4.47\sigma$), below the preset $5\sigma$ threshold. A $5\times5$ aperture gives $617\pm206$~ppm from the same images. The two-minute analysis is pending.
 
-\textbf{Requested observation.} Sector 113 spans six predicted midpoints before data gaps. The tess-point model [8] places the target 354 pixels from the nearest edge on camera 3, CCD 2. In Sector 114 the target lies 45 pixels from an edge on camera 2, CCD 4. A full event spans 67 two-minute samples versus 40 at 200~s. This samples ingress and egress more finely. SPOC light curves, pixel files and centroids allow matched aperture and source checks across sectors. Both listed targets are fainter than $T=7$.
+\textbf{Requested observation.} Sector 113 spans six predicted midpoints before data gaps. The tess-point model [8] places the target 354 pixels from the nearest edge on camera 3, CCD 2. In Sector 114 the target lies 45 pixels from an edge on camera 2, CCD 4. A full event spans 67 two-minute samples versus 40 at 200~s. This samples ingress and egress more finely. SPOC light curves, pixel files and centroids allow matched aperture and source checks across Sectors 111 and 113. Both targets are fainter than $T=7$, so two-minute rather than 20-second cadence is appropriate.
 
 \textbf{Precision and interpretation.} A $5\sigma$ measurement of a 600~ppm dip requires a combined uncertainty of 120~ppm or less. Both QLP fits in Figure~1 reached this formal precision. I will fit a common depth at the fixed times, report coverage and depth for each event, and vary the aperture. Recurrence at a comparable depth on a different detector would justify resolved follow-up. A well-sampled result consistent with zero that excludes 600~ppm would challenge recurrence at that depth. Inadequate coverage or precision would leave the test inconclusive.
 
@@ -43,8 +44,8 @@ The depth is positive in all six sectors and remains positive when any one event
 \captiontext{3}{TIC 402358350 events with linear baselines. SAP (orange) and PDCSAP (blue) share exposures. All eight depths are positive for constant, linear and quadratic baselines in both windows ($1$--$3D$, $1$--$5D$) and flux products. Combined depths span 590--659~ppm. One off-event SAP dip exceeded its event depth in five of six fits.}
 
 \heading{References}
-{\small [1] \href{https://tess.mit.edu/science/ddt/}{TESS DDT104}.
-[2] \href{https://heasarc.gsfc.nasa.gov/docs/tess/sector.html}{TSSC, sector pointings}.
+{\small [1] \href{https://heasarc.gsfc.nasa.gov/docs/tess/sector.html}{TSSC, sector pointings}.
+[2] \href{https://tess.mit.edu/science/ddt/}{TESS DDT104}.
 [3] \href{https://doi.org/10.1051/0004-6361:20020802}{Kov\'acs et al. 2002, A\&A 391, 369}.
 [4] \href{https://archive.stsci.edu/hlsp/tess-spoc}{Caldwell et al. 2020, TESS-SPOC}.
 [5] \href{https://archive.stsci.edu/hlsp/qlp}{Huang et al. 2020, QLP}.
